@@ -1,4 +1,4 @@
-# Install Docker
+# Install
 
 ## Option A One Command Install
 ```bash
